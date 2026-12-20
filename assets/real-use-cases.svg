@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="542" viewBox="0 0 900 542" role="img" aria-labelledby="t d">
+<title id="t">通勤歌单整理：两个实际案例</title><desc id="d">一张歌单分上班下班，实际保存 15 首、46 分钟；旧歌单的 24 首有 22 首新增，2 首已经存在。</desc>
+<defs><linearGradient id="bg" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#101628"/><stop offset="1" stop-color="#211c32"/></linearGradient></defs>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif} .eyebrow{font-size:14px;letter-spacing:2px;font-weight:700}.title{font-size:38px;font-weight:750;fill:#f9f6ff}.label{font-size:23px;font-weight:700;fill:#f8f7fb}.sub{font-size:17px;fill:#c0c8dc}.muted{font-size:15px;fill:#b0bdd4}.key{font-size:43px;font-weight:750}.accent{fill:#b8c6ff}.mint{fill:#8fe8cc}</style>
+<rect width="900" height="542" rx="26" fill="url(#bg)"/>
+<text x="48" y="53" class="eyebrow mint">COMMUTE PLAYLIST CURATOR · 实际使用</text>
+<text x="48" y="106" class="title">出门就能按播放</text>
+<g fill="#b8c6ff" opacity=".32"><rect x="741" y="83" width="11" height="23" rx="5"/><rect x="761" y="62" width="11" height="63" rx="5"/><rect x="781" y="40" width="11" height="107" rx="5"/><rect x="801" y="67" width="11" height="55" rx="5"/><rect x="821" y="77" width="11" height="35" rx="5"/></g>
+<rect x="44" y="140" width="812" height="176" rx="18" fill="#1d2740" stroke="#354365"/>
+<text x="68" y="174" class="eyebrow accent">01 · BUILD / 日常通勤</text>
+<text x="68" y="211" class="label">听到说唱，刚好到站</text>
+<text x="68" y="243" class="sub">上班：FLO · Summertime 开场</text>
+<text x="68" y="274" class="sub">下班：第 8 首 Bellah · Home 接着听</text>
+<rect x="658" y="168" width="162" height="119" rx="14" fill="#151d32"/>
+<text x="681" y="222" class="key accent">15 首</text><text x="682" y="255" class="muted">46 分钟 · 已保存</text>
+<rect x="44" y="335" width="812" height="154" rx="18" fill="#162d2d" stroke="#2b4d4c"/>
+<text x="68" y="369" class="eyebrow mint">02 · MERGE / 收藏整理</text>
+<text x="68" y="407" class="label">24 首旧收藏，合到现有歌单</text>
+<text x="68" y="451" class="sub">22 首补进来 · 2 首已有的跳过 · 原单保留</text>
+<path d="M752 406 768 424 803 387" fill="none" stroke="#8fe8cc" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="48" y="521" class="muted">按真实操作结果绘制，不是 App 截图；不含账号或私人列表。</text>
+</svg>
